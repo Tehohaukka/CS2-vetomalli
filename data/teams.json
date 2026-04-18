@@ -1,0 +1,47 @@
+[
+  {
+    "id": "navi",
+    "name": "Natus Vincere",
+    "short": "NaVi",
+    "region": "EU",
+    "hltv_id": 4608,
+    "elo": 1000,
+    "notes": ""
+  },
+  {
+    "id": "vitality",
+    "name": "Team Vitality",
+    "short": "Vitality",
+    "region": "EU",
+    "hltv_id": 4669,
+    "elo": 1000,
+    "notes": ""
+  },
+  {
+    "id": "g2",
+    "name": "G2 Esports",
+    "short": "G2",
+    "region": "EU",
+    "hltv_id": 5995,
+    "elo": 1000,
+    "notes": ""
+  },
+  {
+    "id": "faze",
+    "name": "FaZe Clan",
+    "short": "FaZe",
+    "region": "EU",
+    "hltv_id": 6667,
+    "elo": 1000,
+    "notes": ""
+  },
+  {
+    "id": "spirit",
+    "name": "Team Spirit",
+    "short": "Spirit",
+    "region": "EU",
+    "hltv_id": 7020,
+    "elo": 1000,
+    "notes": ""
+  }
+]
